@@ -28,3 +28,7 @@ Press `Alt + Q`, select your desired files, and concatenate their contents separ
 
 - **Concatenate Files:**
   - **Shortcut:** `Alt + Q`
+
+## License
+
+Released under the [MIT License](./LICENSE).

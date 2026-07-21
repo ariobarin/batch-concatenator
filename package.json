@@ -4,6 +4,7 @@
   "description": "Quickly combine and copy multiple file contents with ease.",
   "version": "1.0.1",
   "publisher": "doomsy",
+  "license": "MIT",
   "engines": {
     "vscode": "^1.50.0"
   },
@@ -16,7 +17,7 @@
   "main": "./out/extension.js",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Doomsy1/batch-concatenator.git"
+    "url": "https://github.com/ariobarin/batch-concatenator.git"
   },
   "contributes": {
     "commands": [
